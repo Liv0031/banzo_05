@@ -5,9 +5,88 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/styles/mutuals.css" />
     <link rel="stylesheet" href="/styles/forside.css" />
+    <meta name="robots" />
     <title>Document</title>
+    <!--INDSÆT I ALLE HTML-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@100;300;400;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--HERTIL-->
   </head>
   <body>
+    <header class="site-header">
+      <div class="header-content">
+        <nav class="desktop-nav">
+          <a href="./aboutus.html">ABOUT US</a>
+          <a href="">APP</a>
+          <a href="">CATERING</a>
+          <a class="site-logo" href="./index.html">
+            <img src="./imgs/banzo-logo-creme.svg" alt="Logo" />
+          </a>
+          <a href="">CAREERS</a>
+          <a class="da-en" href="">DA|EN</a>
+          <a class="order-now" href="">ORDER NOW →</a>
+        </nav>
+
+        <div class="mobile-nav">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="menu-popover"
+            aria-label="Åbn menu"
+          >
+            ☰
+          </button>
+
+          <nav
+            id="menu-popover"
+            class="menu-list"
+            popover
+            aria-label="Mobilmenu"
+          >
+            <button
+              class="menu-close"
+              type="button"
+              popovertarget="menu-popover"
+              popovertargetaction="hide"
+              aria-label="Luk menu"
+            >
+              ✕
+            </button>
+
+            <ul>
+              <li class="menu-item">
+                <a href="./index.html">Forside →</a>
+              </li>
+
+              <li class="menu-item">
+                <a href="./svg.html">Udforsk Eventet →</a>
+              </li>
+
+              <li class="menu-item">
+                <a href="./form.html">Design Billet →</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
     <!--Script skal stå i bunden af body ALTID-->
     <script src="/javascript/mutual.js"></script>
   </body>

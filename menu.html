@@ -1,14 +1,226 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/styles/mutuals.css" />
-    <link rel="stylesheet" href="/styles/menu.css" />
-    <title>Document</title>
-  </head>
-  <body>
-    <!--Script skal stå i bunden af body ALTID-->
-    <script src="/javascript/mutual.js"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="/styles/mutuals.css" />
+  <link rel="stylesheet" href="/styles/menu.css" />
+  <title>Menu</title>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+
+      <ul class="menu" id="menu" popover>
+        <li><a href="./index.html" aria-current="page">Forside</a></li>
+        <li><a href="./aboutus.html">About us</a></li>
+        <li><a href="./menu.html">Menu</a></li>
+        <li><a href="./careers.html">careers</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+
+    <h1>SOURDOUGH PITA</h1>
+    <h4>Fluffy, WARM PITA PACKED WITH FRESH FILLINGS</h4>
+    <div class="food-grid">
+      <div class="food-item">
+        <div class="food-image">
+          <img src="./img/chicken pita.webp" alt="Chicken pita">
+          <div class="food-hover">
+            <p>etc</p>
+          </div>
+        </div>
+        <h5>CHICKEN PITA</h5>
+        <p>Spread: HUMMUS</p>
+        <p>Dressing: HERB DRESSING</p>
+        <p>Protein: MARINATED DANISH CHICKEN</p>
+      </div>
+
+      <div class="food-item">
+        <div class="food-image">
+          <img src="./img/falafel pita.webp" alt="Falafel pita">
+          <div class="food-hover">
+            <p>etc</p>
+          </div>
+        </div>
+        <h5>FALAFEL PITA</h5>
+        <p>Spread: HUMMUS</p>
+        <p>Dressing: TAHINI YOGURT</p>
+        <p>Protein: HOMEMADE FALAFEL</p>
+      </div>
+
+      <div class="food-item">
+        <div class="food-image">
+          <img src="./img/steak pita.webp" alt="Steak pita">
+          <div class="food-hover">
+            <p>etc</p>
+          </div>
+        </div>
+        <h5>STEAK PITA</h5>
+        <p>Spread: TZATZIKI</p>
+        <p>Dressing: HERB DRESSING</p>
+        <p>Protein: DANISH WELFARE STEAK</p>
+      </div>
+
+      <div class="food-item">
+        <div class="food-image">
+          <img src="./img/halloumi pita.webp" alt="Halloumi pita">
+          <div class="food-hover">
+            <p>etc</p>
+          </div>
+        </div>
+        <h5>HALLOUMI PITA</h5>
+        <p>Spread: HUMMUS</p>
+        <p>Dressing: TAHINI YOGURT & POMEGRANATE MOLASSE</p>
+        <p>Protein: ORGANIC HALLOUMI</p>
+      </div>
+    </div>
+
+    <h1>BOWLS</h1>
+    <h4>Hearty, COLORFUL BOWL WITH GREENS & GRAINS</h4>
+
+    <div class="food-grid">
+      <div class="food-item">
+        <div class="food-image">
+          <img src="./img/chicken bowl.webp" alt="Chicken bowl">
+          <div class="food-hover">
+            <p>etc</p>
+          </div>
+        </div>
+        <h5>CHICKEN BOWL</h5>
+        <p>Spread: HUMMUS</p>
+        <p>Dressing: HERB DRESSING</p>
+        <p>Protein: MARINATED DANISH CHICKEN</p>
+      </div>
+
+      <div class="food-item">
+        <div class="food-image">
+          <img src="./img/falafel bowl.webp" alt="Falafel bowl">
+          <div class="food-hover">
+            <p>etc</p>
+          </div>
+        </div>
+        <h5>FALAFEL BOWL</h5>
+        <p>Spread: HUMMUS</p>
+        <p>Dressing: TAHINI YOGURT</p>
+        <p>Protein: HOMEMADE FALAFEL</p>
+      </div>
+
+      <div class="food-item">
+        <div class="food-image">
+          <img src="./img/steak bowl.webp" alt="Steak bowl">
+          <div class="food-hover">
+            <p>etc</p>
+          </div>
+        </div>
+        <h5>STEAK BOWL</h5>
+        <p>Spread: TZATZIKI</p>
+        <p>Dressing: HERB DRESSING</p>
+        <p>Protein: DANISH WELFARE STEAK</p>
+      </div>
+
+      <div class="food-item">
+        <div class="food-image">
+          <img src="./img/halloumi bowl.webp" alt="Halloumi bowl">
+          <div class="food-hover">
+            <p>etc</p>
+          </div>
+        </div>
+        <h5>HALLOUMI BOWL</h5>
+        <p>Spread: HUMMUS</p>
+        <p>Dressing: TAHINI YOGURT & POMEGRANATE MOLASSE</p>
+        <p>Protein: ORGANIC HALLOUMI</p>
+      </div>
+    </div>
+    <div class="food-slider">
+      <button class="slider-arrow" id="prevBtn">&#10094;</button>
+
+      <div class="food-grid" id="sidesSlider">
+
+        <div class="food-item">
+          <img src="./img/pommes.webp" alt="Pommes">
+          <h5>POMMES FRITES</h5>
+        </div>
+
+        <div class="food-item">
+          <img src="./img/sweet pommes.webp" alt="Sweet pommes">
+          <h5>SWEET POTATO FRIES</h5>
+        </div>
+
+        <div class="food-item">
+          <img src="./img/falafel plate.webp" alt="Falafel plate">
+          <h5>FALAFEL PLATE</h5>
+        </div>
+
+        <div class="food-item">
+          <img src="./img/cauliflower bites.webp" alt="Cauliflower bites">
+          <h5>CAULIFLOWER BITES</h5>
+        </div>
+
+        <div class="food-item">
+          <img src="./img/falafel 3pcs.webp" alt="Falafel pcs">
+          <h5>FALAFEL 3 PCS</h5>
+        </div>
+
+        <div class="food-item">
+          <img src="./img/ekstra brød.webp" alt="Ekstra brød">
+          <h5>EKSTRA BRØD</h5>
+        </div>
+
+      </div>
+
+      <button class="slider-arrow" id="nextBtn">&#10095;</button>
+    </div>
+
+  </main>
+
+
+  <footer class="footer">
+
+    <div class="footer-main">
+
+      <div class="footer-logo">
+        <h2>BANZO</h2>
+        <p>Simple, Done Better</p>
+        <img src="banzo.svg" alt="Banzo illustration" class="footer-illustration">
+      </div>
+
+      <div class="footer-column">
+        <h3>Stores</h3>
+        <a href="#">Sværtegade</a>
+        <a href="#">Falkoner Allé</a>
+        <a href="#">Trianglen</a>
+        <a href="#">Nordhavn</a>
+        <a href="#">Nørrebro</a>
+        <a href="#">Kajen</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Discover</h3>
+        <a href="#">Menu</a>
+        <a href="#">App</a>
+        <a href="#">About us</a>
+        <a href="#">Catering</a>
+        <a href="#">Careers</a>
+        <a href="#">Contact</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <a href="#">Terms</a>
+      <a href="#">Smiley Ordning</a>
+      <a href="#">Allergies</a>
+      <a href="#">Instagram</a>
+    </div>
+
+  </footer>
+
+  <script src="/javascript/mutual.js"></script>
+</body>
+
 </html>

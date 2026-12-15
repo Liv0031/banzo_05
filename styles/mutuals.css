@@ -1,0 +1,237 @@
+/*************** Reset *********************/
+:root {
+  --green: #215242;
+  --orange: #f47623;
+  --cream: #e9ecd5;
+  --red: #be2f2f;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 20px;
+  margin-top: 70px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*** VARIABLER ***/
+html {
+  --color-orange: #f47623;
+  --color-offwhite: #e9ecd5;
+}
+
+/**** SKRIFTTYPER **/
+h1 {
+  font-family: "Londrina Solid", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--color-offwhite);
+  font-size: 5rem;
+}
+h2 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  color: #215242;
+  font-size: 2.5rem;
+}
+
+p {
+  font-family: "Figtree", sans-serif;
+  font-size: 1.5rem;
+  color: var(--green);
+}
+a {
+  font-family: "Figtree", sans-serif;
+}
+
+body {
+  background: #e9ecd5;
+}
+
+.site-header {
+  color: var(--color-offwhite);
+  position: relative;
+  z-index: 10;
+  font-family: "Figtree", sans-serif;
+  padding-inline: 25px;
+  padding-top: 15px;
+}
+
+.header-content {
+  min-height: 80px;
+}
+
+.site-logo img {
+  width: 20vw;
+  justify-self: center;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.desktop-nav a {
+  color: var(--color-page);
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.3rem 0.5rem;
+}
+
+.desktop-nav a.order-now {
+  background: var(--color-orange);
+  padding: 10px;
+  color: black;
+}
+
+.desktop-nav a:hover:not(.da-en, .order-now) {
+  color: var(--color-orange);
+}
+
+/**** MOBIL NAV *****/
+
+.mobile-nav {
+  display: none;
+}
+
+@media (width < 767px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: block;
+  }
+
+  .header-content {
+    padding: var(--space-1);
+  }
+
+  .site-logo {
+    font-size: 1.5rem;
+  }
+}
+
+/* Footerens baggrund */
+.footer {
+  background-color: #215242;
+  color: #e9ecd5;
+  margin: 0 auto;
+  padding: 28px 25px 15px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Footerens tekst */
+.footer h2,
+.footer p,
+.footer h3,
+.footer a {
+  color: #e9ecd5;
+}
+
+/* Øverste del */
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr 1fr;
+  padding: 0 15px 20px;
+}
+
+/* Logo og illustration */
+.logo-footer {
+  width: 18vw;
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  font-size: 18px;
+  margin: 0;
+}
+
+.footer-illustration {
+  width: 200px;
+  height: auto;
+  display: block;
+  margin-top: 15px;
+}
+
+/* Linkkolonner */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-transform: uppercase;
+}
+
+.footer-column h3 {
+  font-size: 1.5rem;
+  margin: 4px 0 5px;
+  font-weight: bold;
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer-column a {
+  font-size: 1rem;
+  text-decoration: none;
+  font-family: "Figtree", sans-serif;
+  margin-block: 5px;
+}
+
+/* Nederste del */
+.footer-bottom {
+  border-top: 2px solid #e9ecd5;
+  display: flex;
+  gap: 22px;
+  padding: 13px 10px 0;
+}
+
+.footer-bottom a {
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+/* Mobil */
+@media (max-width: 600px) {
+  .footer {
+    width: 100%;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 30px;
+  }
+
+  .footer-logo {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+html::before {
+  content: "";
+  block-size: 4px;
+  background-color: var(--color-orange);
+  position: fixed;
+  inset: 0;
+  animation: progress 2s linear;
+  transform-origin: 0;
+  animation-timeline: scroll();
+  z-index: 100;
+}

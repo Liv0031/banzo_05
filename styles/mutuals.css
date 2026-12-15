@@ -141,21 +141,18 @@ body {
 }
 
 /* Logo og illustration */
-.footer-logo h2 {
-  font-size: 40px;
-  font-weight: 800;
-  margin: 0;
-  line-height: 1;
-  letter-spacing: -1px;
+.logo-footer {
+  width: 18vw;
+  margin-bottom: 10px;
 }
 
 .footer-logo p {
-  font-size: 14px;
+  font-size: 18px;
   margin: 0;
 }
 
 .footer-illustration {
-  width: 180px;
+  width: 200px;
   height: auto;
   display: block;
   margin-top: 15px;
@@ -166,17 +163,21 @@ body {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  text-transform: uppercase;
 }
 
 .footer-column h3 {
-  font-size: 15px;
+  font-size: 1.5rem;
   margin: 4px 0 5px;
   font-weight: bold;
+  font-family: "Montserrat", sans-serif;
 }
 
 .footer-column a {
-  font-size: 12px;
-  text-decoration: underline;
+  font-size: 1rem;
+  text-decoration: none;
+  font-family: "Figtree", sans-serif;
+  margin-block: 5px;
 }
 
 /* Nederste del */
@@ -188,7 +189,7 @@ body {
 }
 
 .footer-bottom a {
-  font-size: 9px;
+  font-size: 0.8rem;
   text-decoration: none;
 }
 
@@ -211,4 +212,16 @@ body {
     flex-wrap: wrap;
     gap: 12px;
   }
+}
+
+html::before {
+  content: "";
+  block-size: 4px;
+  background-color: var(--color-orange);
+  position: fixed;
+  inset: 0;
+  animation: progress 2s linear;
+  transform-origin: 0;
+  animation-timeline: scroll();
+  z-index: 100;
 }

@@ -1,3 +1,7 @@
+header {
+  background-color: #1d4d3e;
+}
+
 .about-page {
   background-color: #e9ecd5;
   color: #1d4d3e;
@@ -111,6 +115,30 @@
 }
 
 /******************* mobil version *******************/
+.about-interview h2 {
+  color: #e8ecd5;
+}
+
+.about-interview p {
+  color: #e8ecd5;
+}
+.about-interview {
+  background-color: #1d4d3e;
+  border-radius: 20px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.about-interview iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  border: none;
+}
 
 @media (max-width: 768px) {
   .about-page {

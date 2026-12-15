@@ -1,4 +1,10 @@
 /*************** Reset *********************/
+:root {
+  --green: #215242;
+  --orange: #f47623;
+  --cream: #e9ecd5;
+  --red: #be2f2f;
+}
 * {
   margin: 0;
   padding: 0;
@@ -37,17 +43,21 @@ h2 {
   font-optical-sizing: auto;
   font-weight: 900;
   font-style: normal;
-  color: var(--color-offwhite);
+  color: #215242;
   font-size: 2.5rem;
 }
 
 p {
   font-family: "Figtree", sans-serif;
   font-size: 1.5rem;
+  color: var(--green);
+}
+a {
+  font-family: "Figtree", sans-serif;
 }
 
 body {
-  background: rgb(113, 97, 97);
+  background: #e9ecd5;
 }
 
 .site-header {

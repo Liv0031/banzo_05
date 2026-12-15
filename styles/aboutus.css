@@ -1,5 +1,5 @@
 .about-page {
-  background-color: #e8ecd5;
+  background-color: #e9ecd5;
   color: #1d4d3e;
   font-family: Arial, sans-serif;
   padding: 40px 4% 60px;
@@ -89,9 +89,8 @@
   margin-top: 10px;
 }
 .about-page p {
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  line-height: 1.5;
+  letter-spacing: 0, 5px;
+  line-height: 1, 5px;
 }
 
 /************************ h1, h2 ***************************/

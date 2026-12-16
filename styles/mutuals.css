@@ -56,8 +56,8 @@ a {
   font-family: "Figtree", sans-serif;
 }
 
-body {
-  background: #e9ecd5;
+.test-class {
+  background: #767962;
 }
 
 .site-header {
@@ -93,12 +93,19 @@ body {
 
 .desktop-nav a.order-now {
   background: var(--color-orange);
-  padding: 10px;
+  padding: 10px 15px;
   color: black;
+  transition: 0.2s;
 }
 
 .desktop-nav a:hover:not(.da-en, .order-now) {
   color: var(--color-orange);
+}
+
+.desktop-nav a.order-now:hover {
+  color: var(--color-offwhite);
+  scale: 1.1;
+  border-radius: 5px;
 }
 
 /**** MOBIL NAV *****/
@@ -107,21 +114,113 @@ body {
   display: none;
 }
 
-@media (width < 767px) {
+.menu-button {
+  background: transparent;
+  border: none;
+  color: var(--color-offwhite);
+  font-size: 3rem;
+}
+
+.menu-list {
+  position: absolute;
+  margin: 0;
+  width: 100vw;
+  padding: 15px;
+
+  background: var(--color-orange);
+  border: none;
+  box-shadow: 0 10px 30px #0002;
+  color: var(--color-offwhite);
+}
+
+/* POPOVER ANIMATION */
+.menu-list {
+  scale: 1 0;
+  transform-origin: top center;
+
+  transition:
+    scale 0.3s,
+    display 0.3s allow-discrete,
+    overlay 0.3s allow-discrete;
+}
+
+.menu-list:popover-open {
+  opacity: 1;
+  scale: 1;
+}
+
+@starting-style {
+  .menu-list:popover-open {
+    opacity: 0;
+    scale: 1 0;
+  }
+}
+
+/* LUK KNAP */
+.menu-close {
+  display: block;
+  margin-right: auto;
+  background: transparent;
+  padding: 10px;
+  border: none;
+  color: var(--color-surface);
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* MENU LINKS */
+.menu-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+}
+
+.menu-item a {
+  display: block;
+  padding: 10px 0;
+  color: var(--color-offwhite);
+  text-decoration: none;
+  font-size: 1.9rem;
+  font-family: "Figtree", sans-serif;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.menu-item:last-child a {
+  background: var(--color-offwhite);
+  color: var(--color-orange);
+  padding: 10px;
+  font-weight: bolder;
+}
+
+@media (width < 700px) {
+  .header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
   .desktop-nav {
+    display: contents;
+  }
+
+  .desktop-nav a:not(.site-logo, .order-now) {
     display: none;
   }
 
   .mobile-nav {
     display: block;
+    order: -1;
   }
 
-  .header-content {
-    padding: var(--space-1);
+  .desktop-nav a.order-now {
+    white-space: nowrap;
+    font-size: 0.85rem;
   }
 
-  .site-logo {
-    font-size: 1.5rem;
+  .site-logo img {
+    display: block;
+    width: clamp(80px, 35vw, 140px);
   }
 }
 
@@ -154,6 +253,9 @@ body {
 .logo-footer {
   width: 18vw;
   margin-bottom: 10px;
+  @media (width < 700px) {
+    width: 35vw;
+  }
 }
 
 .footer-logo p {
@@ -188,6 +290,10 @@ body {
   text-decoration: underline;
 }
 
+.footer-column a:hover {
+  color: #b5b7a5;
+}
+
 /* Nederste del */
 .footer-bottom {
   border-top: 2px solid #e9ecd5;
@@ -199,6 +305,10 @@ body {
 .footer-bottom a {
   font-size: 9px;
   text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: #b5b7a5;
 }
 
 /* Mobil */
@@ -222,13 +332,19 @@ body {
   }
 }
 
+@keyframes progress {
+  from {
+    scale: 0 1;
+  }
+}
+
 html::before {
   content: "";
   block-size: 4px;
   background-color: var(--color-orange);
   position: fixed;
-  inset: 0;
-  animation: progress 2s linear;
+  inset: 0 0 auto 0;
+  animation: progress linear;
   transform-origin: 0;
   animation-timeline: scroll();
   z-index: 100;

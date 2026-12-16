@@ -286,16 +286,11 @@ a {
 }
 
 .footer-column a {
-<<<<<<< HEAD
   font-size: 1rem;
   text-decoration: none;
   font-family: "Figtree", sans-serif;
   margin-block: 5px;
   /*test*/
-=======
-  font-size: 12px;
-  text-decoration: underline;
->>>>>>> origin/main
 }
 
 .footer-column a:hover {

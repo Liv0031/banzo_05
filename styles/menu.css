@@ -9,13 +9,17 @@ h2 {
   color: #215242;
 }
 
-h4 {
+h3 {
+  margin-top: 5px;
+  margin-bottom: 10px;
   color: #ff6702;
   padding-bottom: 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-h5 {
+h4 {
   color: #ff6702;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
 
 /* BILLEDER */
@@ -33,9 +37,11 @@ h5 {
   display: block;
 }
 
-.food-item h5 {
+.food-item h4 {
   margin-top: 12px;
-  font-size: 1rem;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
 /* Mobil */
@@ -115,11 +121,11 @@ h5 {
   opacity: 1;
 }
 
-.food-item:hover img {
-  transform: scale(1.05);
+.food-item:hover .food-hover p {
+  color: #e9ecd5;
 }
 
-p {
+.food-item:hover i p {
   font-size: 1rem;
 }
 
@@ -173,4 +179,114 @@ main {
   display: block;
   width: 100%;
   cursor: pointer;
+}
+
+.food-item p {
+  font-size: 16px;
+}
+
+.slider-arrow {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 10px;
+}
+
+/* HOVER-EFFEKT PÅ SIDES-BILLEDER */
+#sidesSlider .food-item {
+  transition: transform 0.3s ease;
+}
+
+#sidesSlider .food-item:hover {
+  transform: translateY(-10px);
+}
+
+/* MOBIL VERSION */
+
+/*************** MOBILVERSION ***************/
+@media (max-width: 767px) {
+  /* Hovedindhold */
+  main {
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+  }
+
+  /* Overskrifter */
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+    padding-bottom: 0.5rem;
+  }
+
+  /* Pita og bowls: 2 billeder pr. række */
+  .food-grid:not(#sidesSlider) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 35px;
+  }
+
+  /* Madkort */
+  .food-item {
+    min-width: 0;
+  }
+
+  .food-item h4 {
+    font-size: 0.95rem;
+  }
+
+  .food-item p {
+    font-size: 0.85rem;
+  }
+
+  /* Sides-carousel */
+  #sidesSlider {
+    display: flex;
+    gap: 12px;
+  }
+  #sidesSlider .food-item {
+    flex: 0 0 100%;
+  }
+
+  /* Carousel-pile */
+  .food-slider {
+    gap: 5px;
+  }
+
+  .slider-arrow {
+    min-width: 35px;
+    min-height: 44px;
+    font-size: 20px;
+    padding: 5px;
+  }
+
+  /* Hover-effekt på sides */
+  #sidesSlider .food-item:hover {
+    transform: translateY(-5px);
+  }
+}
+
+@media (max-width: 766px) {
+  .site-header {
+    display: block;
+    width: 100%;
+    min-height: 65px;
+    padding: 10px 15px;
+  }
+
+  .header-content {
+    min-height: 45px;
+  }
+
+  .menu-button {
+    display: block;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: #e9ecd5;
+    cursor: pointer;
+  }
 }

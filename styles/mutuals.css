@@ -286,8 +286,10 @@ a {
 }
 
 .footer-column a {
-  font-size: 12px;
-  text-decoration: underline;
+  font-size: 1rem;
+  text-decoration: none;
+  font-family: "Figtree", sans-serif;
+  margin-block: 5px;
 }
 
 .footer-column a:hover {

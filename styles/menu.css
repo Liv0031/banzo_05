@@ -4,6 +4,10 @@ body {
   margin: 0;
 }
 
+header {
+  background-color: #215242;
+}
+
 /* TEKSTER */
 h2 {
   color: #215242;
@@ -131,15 +135,6 @@ h4 {
 
 main {
   max-width: 1400px;
-}
-
-.site-header {
-  background-color: #215242;
-  position: relative;
-  z-index: 10;
-  font-family: "Figtree", sans-serif;
-  padding-inline: 25px;
-  padding-top: 15px;
 }
 
 .li {

@@ -4,111 +4,14 @@ body {
   margin: 0;
 }
 
-/* Footerens baggrund */
-.footer {
-  background-color: #215242;
-  color: #e9ecd5;
-  margin: 0 auto;
-  padding: 28px 25px 15px;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-/* Footerens tekst */
-.footer h2,
-.footer p,
-.footer h3,
-.footer a {
-  color: #e9ecd5;
-}
-
-/* Øverste del */
-.footer-main {
-  display: grid;
-  grid-template-columns: 1.2fr 0.9fr 1fr;
-  padding: 0 15px 20px;
-}
-
-/* Logo og illustration */
-.footer-logo h2 {
-  font-size: 40px;
-  font-weight: 800;
-  margin: 0;
-  line-height: 1;
-  letter-spacing: -1px;
-}
-
-.footer-logo p {
-  font-size: 14px;
-  margin: 0;
-}
-
-.footer-illustration {
-  width: 180px;
-  height: auto;
-  display: block;
-  margin-top: 15px;
-}
-
-/* Linkkolonner */
-.footer-column {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.footer-column h3 {
-  font-size: 15px;
-  margin: 4px 0 5px;
-  font-weight: bold;
-}
-
-.footer-column a {
-  font-size: 12px;
-  text-decoration: underline;
-}
-
-/* Nederste del */
-.footer-bottom {
-  border-top: 2px solid #e9ecd5;
-  display: flex;
-  gap: 22px;
-  padding: 13px 10px 0;
-}
-
-.footer-bottom a {
-  font-size: 9px;
-  text-decoration: none;
-}
-
-/* Mobil */
-@media (max-width: 600px) {
-  .footer {
-    width: 100%;
-  }
-
-  .footer-main {
-    grid-template-columns: 1fr 1fr;
-    row-gap: 30px;
-  }
-
-  .footer-logo {
-    grid-column: 1 / -1;
-  }
-
-  .footer-bottom {
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-}
-
-/* OVERSKRIFTER */
-h1 {
-  color: #ff6702;
+/* TEKSTER */
+h2 {
+  color: #215242;
 }
 
 h4 {
   color: #ff6702;
+  padding-bottom: 1rem;
 }
 
 h5 {
@@ -132,48 +35,53 @@ h5 {
 
 .food-item h5 {
   margin-top: 12px;
-  font-size: 14px;
+  font-size: 1rem;
 }
 
 /* Mobil */
-@media (max-width: 700px) {
+@media (max-width: 800px) {
   .food-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* CAROUSSEL SIDE */
+/* CAROSEL */
 .food-slider {
   display: flex;
   align-items: center;
   gap: 15px;
 }
 
-.food-slider .food-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+.food-grid {
+  display: flex;
   gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
   flex: 1;
-  min-width: 0;
-  margin-bottom: 50px;
+  scrollbar-width: none;
 }
 
-.food-slider .food-item {
-  min-width: 0;
+.food-grid::-webkit-scrollbar {
+  display: none;
 }
 
-.food-slider .food-item img {
+.food-item {
+  flex: 0 0 calc((100% - 60px) / 4);
+  scroll-snap-align: start;
+}
+
+.food-item img {
   width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
+  display: block;
 }
 
 .slider-arrow {
-  border: none;
   background: none;
-  font-size: 28px;
-  cursor: pointer;
+  border: none;
   color: #215242;
+  font-size: 25px;
+  cursor: pointer;
 }
 
 /* POPOVER */
@@ -194,9 +102,9 @@ h5 {
   background-color: rgba(33, 82, 66, 0.8);
   color: #e9ecd5;
   display: flex;
-  justify-content: center;
+  justify-content: left;
   align-items: center;
-  text-align: center;
+  text-align: left;
   padding: 15px;
   opacity: 0;
   transition: 0.3s ease;
@@ -211,6 +119,58 @@ h5 {
   transform: scale(1.05);
 }
 
+p {
+  font-size: 1rem;
+}
+
+main {
+  max-width: 1400px;
+}
+
+.site-header {
+  background-color: #215242;
+  position: relative;
+  z-index: 10;
+  font-family: "Figtree", sans-serif;
+  padding-inline: 25px;
+  padding-top: 15px;
+}
+
+.li {
+  text-align: left;
+}
+
 .food-hover p {
+  font-family: Georgia, "Times New Roman", Times, serif;
   font-size: 13px;
+}
+
+.food-hover ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.food-hover li {
+  list-style: none;
+}
+
+.food-hover li p {
+  margin: 10px;
+  font-size: 1.5rem;
+}
+
+.food-hover {
+  pointer-events: none;
+}
+
+.food-image a {
+  display: block;
+  cursor: pointer;
+}
+
+.food-image a img {
+  display: block;
+  width: 100%;
+  cursor: pointer;
 }

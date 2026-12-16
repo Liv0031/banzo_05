@@ -5,175 +5,376 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
+  <meta name="description"
+    content="Explore the Banzo menu with fresh sourdough pita, colorful bowls and delicious sides. Simple, done better.">
   <link rel="stylesheet" href="/styles/mutuals.css" />
   <link rel="stylesheet" href="/styles/menu.css" />
   <title>Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@100;300;400;900&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/png" href="imgs/favicon 1.png">
 </head>
 
 <body>
   <header class="site-header">
-    <nav class="site-nav">
+    <div class="header-content">
 
-      <ul class="menu" id="menu" popover>
-        <li><a href="./index.html" aria-current="page">Forside</a></li>
-        <li><a href="./aboutus.html">About us</a></li>
-        <li><a href="./menu.html">Menu</a></li>
-        <li><a href="./careers.html">careers</a></li>
-      </ul>
-    </nav>
+
+
+      <nav class="desktop-nav">
+        <a href="./aboutus.html">ABOUT US</a>
+        <a href="">APP</a>
+        <a href="">CATERING</a>
+        <a class="site-logo" href="./index.html"> <img src="./imgs/banzo-logo-creme.svg" alt="Logo">
+        </a>
+        <a href="">CAREERS</a>
+        <a class="da-en" href="">DA|EN</a>
+        <a class="order-now" href="https://banzo.dully.io/vaelg-restaurant/">ORDER NOW →</a>
+      </nav>
+
+      <div class="mobile-nav">
+
+        <button class="menu-button" type="button" popovertarget="menu-popover" aria-label="Åbn menu">
+          ☰
+        </button>
+
+        <nav id="menu-popover" class="menu-list" popover aria-label="Mobilmenu">
+
+          <button class="menu-close" type="button" popovertarget="menu-popover" popovertargetaction="hide"
+            aria-label="Luk menu">
+            ✕
+          </button>
+          <ul>
+            <li class="menu-item">
+              <a href="./index.html">Forside →</a>
+            </li>
+
+            <li class="menu-item">
+              <a href="./svg.html">Udforsk Eventet →</a>
+            </li>
+
+            <li class="menu-item">
+              <a href="./form.html">Design Billet →</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+    </div>
   </header>
   <main>
 
-    <h1>SOURDOUGH PITA</h1>
+    <h2>SOURDOUGH PITA</h2>
     <h4>Fluffy, WARM PITA PACKED WITH FRESH FILLINGS</h4>
     <div class="food-grid">
       <div class="food-item">
         <div class="food-image">
-          <img src="./img/chicken pita.webp" alt="Chicken pita">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/chicken pita.webp" alt="Chicken pita">
+          </a>
           <div class="food-hover">
-            <p>etc</p>
+            <ul>
+              <li>
+                <p>Kcal: 796</p>
+              </li>
+              <li>
+                <p>Protein: 34</p>
+              </li>
+              <li>
+                <p>Carbs: 83</p>
+              </li>
+              <li>
+                <p>Fat: 26</p>
+              </li>
+              <li>
+                <p>Sugar: 8</p>
+              </li>
+            </ul>
           </div>
         </div>
         <h5>CHICKEN PITA</h5>
-        <p>Spread: HUMMUS</p>
-        <p>Dressing: HERB DRESSING</p>
-        <p>Protein: MARINATED DANISH CHICKEN</p>
+        <p>Spread: Hummus</p>
+        <p>Dressing: Herb Dressing</p>
+        <p>Protein: Marinated Danish Chicken</p>
       </div>
 
       <div class="food-item">
         <div class="food-image">
-          <img src="./img/falafel pita.webp" alt="Falafel pita">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/falafel pita.webp" alt="Falafel pita">
+          </a>
           <div class="food-hover">
-            <p>etc</p>
+            <ul>
+              <li>
+                <p>Kcal: 871</p>
+              </li>
+              <li>
+                <p>Protein: 29</p>
+              </li>
+              <li>
+                <p>Carbs: 113</p>
+              </li>
+              <li>
+                <p>Fat: 24</p>
+              </li>
+              <li>
+                <p>Sugar: 13</p>
+              </li>
+            </ul>
           </div>
         </div>
         <h5>FALAFEL PITA</h5>
-        <p>Spread: HUMMUS</p>
-        <p>Dressing: TAHINI YOGURT</p>
-        <p>Protein: HOMEMADE FALAFEL</p>
+        <p>Spread: Hummus</p>
+        <p>Dressing: Tahini Yougurt</p>
+        <p>Protein: Homemade Falafel</p>
       </div>
 
       <div class="food-item">
         <div class="food-image">
-          <img src="./img/steak pita.webp" alt="Steak pita">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/steak pita.webp" alt="Steak pita">
+          </a>
           <div class="food-hover">
-            <p>etc</p>
+            <ul>
+              <li>
+                <p>Kcal: 751</p>
+              </li>
+              <li>
+                <p>Protein: 32</p>
+              </li>
+              <li>
+                <p>Carbs: 80</p>
+              </li>
+              <li>
+                <p>Fat: 24</p>
+              </li>
+              <li>
+                <p>Sugar: 8</p>
+              </li>
+            </ul>
           </div>
         </div>
         <h5>STEAK PITA</h5>
-        <p>Spread: TZATZIKI</p>
-        <p>Dressing: HERB DRESSING</p>
-        <p>Protein: DANISH WELFARE STEAK</p>
+        <p>Spread: Tzatziki</p>
+        <p>Dressing: Herb Dressing</p>
+        <p>Protein: Danish Welfare Steak</p>
       </div>
 
       <div class="food-item">
         <div class="food-image">
-          <img src="./img/halloumi pita.webp" alt="Halloumi pita">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/halloumi pita.webp" alt="Halloumi pita">
+          </a>
           <div class="food-hover">
-            <p>etc</p>
+            <ul>
+              <li>
+                <p>Kcal: 868</p>
+              </li>
+              <li>
+                <p>Protein: 38</p>
+              </li>
+              <li>
+                <p>Carbs: 89</p>
+              </li>
+              <li>
+                <p>Fat: 34</p>
+              </li>
+              <li>
+                <p>Sugar: 13</p>
+              </li>
+            </ul>
           </div>
         </div>
         <h5>HALLOUMI PITA</h5>
-        <p>Spread: HUMMUS</p>
-        <p>Dressing: TAHINI YOGURT & POMEGRANATE MOLASSE</p>
-        <p>Protein: ORGANIC HALLOUMI</p>
+        <p>Spread: Hummus</p>
+        <p>Dressing: Tahini Yogurt & Pomegrante Molasse</p>
+        <p>Protein: Organic Halloumi</p>
       </div>
     </div>
 
-    <h1>BOWLS</h1>
+    <h2>BOWLS</h2>
     <h4>Hearty, COLORFUL BOWL WITH GREENS & GRAINS</h4>
 
     <div class="food-grid">
       <div class="food-item">
         <div class="food-image">
-          <img src="./img/chicken bowl.webp" alt="Chicken bowl">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/chicken bowl.webp" alt="Chicken bowl">
+          </a>
           <div class="food-hover">
-            <p>etc</p>
+            <ul>
+              <li>
+                <p>Kcal: 669</p>
+              </li>
+              <li>
+                <p>Protein: 32</p>
+              </li>
+              <li>
+                <p>Carbs: 53</p>
+              </li>
+              <li>
+                <p>Fat: 28</p>
+              </li>
+              <li>
+                <p>Sugar: 13</p>
+              </li>
+            </ul>
           </div>
         </div>
         <h5>CHICKEN BOWL</h5>
-        <p>Spread: HUMMUS</p>
-        <p>Dressing: HERB DRESSING</p>
-        <p>Protein: MARINATED DANISH CHICKEN</p>
+        <p>Spread: Hummus</p>
+        <p>Dressing: Herb Dressing</p>
+        <p>Protein: Marinated Danish Chicken</p>
       </div>
 
       <div class="food-item">
         <div class="food-image">
-          <img src="./img/falafel bowl.webp" alt="Falafel bowl">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/falafel bowl.webp" alt="Falafel bowl">
+          </a>
           <div class="food-hover">
-            <p>etc</p>
+            <ul>
+              <li>
+                <p>Kcal: 744</p>
+              </li>
+              <li>
+                <p>Protein: 30</p>
+              </li>
+              <li>
+                <p>Carbs: 83</p>
+              </li>
+              <li>
+                <p>Fat: 26</p>
+              </li>
+              <li>
+                <p>Sugar: 19</p>
+              </li>
+            </ul>
           </div>
         </div>
         <h5>FALAFEL BOWL</h5>
-        <p>Spread: HUMMUS</p>
-        <p>Dressing: TAHINI YOGURT</p>
-        <p>Protein: HOMEMADE FALAFEL</p>
+        <p>Spread: Hummus</p>
+        <p>Dressing: Tahini Yogurt</p>
+        <p>Protein: Homemade Falafel</p>
       </div>
 
       <div class="food-item">
         <div class="food-image">
-          <img src="./img/steak bowl.webp" alt="Steak bowl">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/steak bowl.webp" alt="Steak bowl">
+          </a>
           <div class="food-hover">
-            <p>etc</p>
+            <ul>
+              <li>
+                <p>Kcal: 605</p>
+              </li>
+              <li>
+                <p>Protein: 28</p>
+              </li>
+              <li>
+                <p>Carbs: 49</p>
+              </li>
+              <li>
+                <p>Fat: 25</p>
+              </li>
+              <li>
+                <p>Sugar: 13</p>
+              </li>
+            </ul>
           </div>
         </div>
         <h5>STEAK BOWL</h5>
-        <p>Spread: TZATZIKI</p>
-        <p>Dressing: HERB DRESSING</p>
-        <p>Protein: DANISH WELFARE STEAK</p>
+        <p>Spread: Tzatziki</p>
+        <p>Dressing: Herb Dressing</p>
+        <p>Protein: Danish Welfare Steak</p>
       </div>
 
       <div class="food-item">
         <div class="food-image">
-          <img src="./img/halloumi bowl.webp" alt="Halloumi bowl">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/halloumi bowl.webp" alt="Halloumi bowl">
+          </a>
           <div class="food-hover">
-            <p>etc</p>
+            <ul>
+              <li>
+                <p>Kcal: 730</p>
+              </li>
+              <li>
+                <p>Protein: 35</p>
+              </li>
+              <li>
+                <p>Carbs: 58</p>
+              </li>
+              <li>
+                <p>Fat: 36</p>
+              </li>
+              <li>
+                <p>Sugar: 17</p>
+              </li>
+            </ul>
           </div>
         </div>
         <h5>HALLOUMI BOWL</h5>
-        <p>Spread: HUMMUS</p>
-        <p>Dressing: TAHINI YOGURT & POMEGRANATE MOLASSE</p>
+        <p>Spread: Hummus</p>
+        <p>Dressing: Tahini Yogurt & Pomegrante Molasse</p>
         <p>Protein: ORGANIC HALLOUMI</p>
       </div>
     </div>
+    <h2>SIDES</h2>
     <div class="food-slider">
-      <button class="slider-arrow" id="prevBtn">&#10094;</button>
-
+      <button class="slider-arrow" id="prevBtn" type="button">&#10094;</button>
       <div class="food-grid" id="sidesSlider">
-
         <div class="food-item">
-          <img src="./img/pommes.webp" alt="Pommes">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/pommes.webp" alt="Pommes">
+          </a>
           <h5>POMMES FRITES</h5>
         </div>
 
         <div class="food-item">
-          <img src="./img/sweet pommes.webp" alt="Sweet pommes">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/sweet pommes.webp" alt="Sweet pommes">
+          </a>
           <h5>SWEET POTATO FRIES</h5>
         </div>
 
         <div class="food-item">
-          <img src="./img/falafel plate.webp" alt="Falafel plate">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/falafel plate.webp" alt="Falafel plate">
+          </a>
           <h5>FALAFEL PLATE</h5>
         </div>
 
         <div class="food-item">
-          <img src="./img/cauliflower bites.webp" alt="Cauliflower bites">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/cauliflower bites.webp" alt="Cauliflower bites">
+          </a>
           <h5>CAULIFLOWER BITES</h5>
         </div>
 
         <div class="food-item">
-          <img src="./img/falafel 3pcs.webp" alt="Falafel pcs">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/falafel 3pcs.webp" alt="Falafel pcs">
+          </a>
           <h5>FALAFEL 3 PCS</h5>
         </div>
 
         <div class="food-item">
-          <img src="./img/ekstra brød.webp" alt="Ekstra brød">
+          <a href="https://banzo.dully.io/vaelg-restaurant/">
+            <img src="./img/ekstra brød.webp" alt="Ekstra brød">
+          </a>
           <h5>EKSTRA BRØD</h5>
         </div>
 
       </div>
 
-      <button class="slider-arrow" id="nextBtn">&#10095;</button>
+      <button class="slider-arrow" id="nextBtn" type="button">&#10095;</button>
     </div>
 
   </main>

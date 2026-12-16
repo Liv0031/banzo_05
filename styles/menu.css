@@ -268,25 +268,3 @@ main {
     transform: translateY(-5px);
   }
 }
-
-@media (max-width: 766px) {
-  .site-header {
-    display: block;
-    width: 100%;
-    min-height: 65px;
-    padding: 10px 15px;
-  }
-
-  .header-content {
-    min-height: 45px;
-  }
-
-  .menu-button {
-    display: block;
-    font-size: 28px;
-    background: none;
-    border: none;
-    color: #e9ecd5;
-    cursor: pointer;
-  }
-}

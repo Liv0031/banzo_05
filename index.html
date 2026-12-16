@@ -5,9 +5,299 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/styles/mutuals.css" />
     <link rel="stylesheet" href="/styles/forside.css" />
+    <meta name="robots" />
     <title>Document</title>
+    <!--INDSÆT I ALLE HTML-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@100;300;400;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--HERTIL-->
   </head>
   <body>
+    <header class="site-header">
+      <div class="header-content">
+        <nav class="desktop-nav">
+          <a href="./aboutus.html">ABOUT US</a>
+          <a href="#">APP</a>
+          <a href="#">CATERING</a>
+          <a class="site-logo" href="./index.html">
+            <img src="./imgs/banzo-logo-creme.svg" alt="Logo" />
+          </a>
+          <a href="">CAREERS</a>
+          <a class="da-en" href="#">DA|EN</a>
+          <a class="order-now" href="#">ORDER NOW →</a>
+        </nav>
+
+        <div class="mobile-nav">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="menu-popover"
+            aria-label="Åbn menu"
+          >
+            ☰
+          </button>
+
+          <nav
+            id="menu-popover"
+            class="menu-list"
+            popover
+            aria-label="Mobilmenu"
+          >
+            <button
+              class="menu-close"
+              type="button"
+              popovertarget="menu-popover"
+              popovertargetaction="hide"
+              aria-label="Luk menu"
+            >
+              ✕
+            </button>
+
+            <ul>
+              <li class="menu-item">
+                <a href="./index.html">Forside →</a>
+              </li>
+
+              <li class="menu-item">
+                <a href="./svg.html">Udforsk Eventet →</a>
+              </li>
+
+              <li class="menu-item">
+                <a href="./form.html">Design Billet →</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class="main-frontpage">
+      <!--HERO!-->
+      <section class="herofrontpage">
+        <img
+          class="frontpage_pic"
+          src="./frontpage/forside-billede.webp"
+          alt="Banzo pitas i brun papirindpakning"
+        />
+        <div class="hero-content-frontpage">
+          <h1>SIMPLE, DONE BETTER</h1>
+          <div class="hero-buttons-frontpage">
+            <a class="button-outline-frontpage" href="#">DOWNLOAD OUR APP →</a>
+            <a class="button-outline-light-frontpage" href="./menu.html"
+              >VIEW OUR MENU →</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!--OUR STORY-->
+      <section class="story-frontpage">
+        <div class="story-text-frontpage">
+          <h2>OUR STORY</h2>
+          <p>
+            Banzo started in 2019 with a simple idea: take the basics and make
+            them better.
+          </p>
+          <p>
+            We bake our sourdough pitas fresh in-house and fill them with
+            carefully marinated proteins, house-made toppings, and bold flavors
+            layered just right.
+          </p>
+          <p>That’s what we call: simple, done better.</p>
+
+          <a class="button-orange-frontpage" href="./aboutus.html"
+            >LEARN MORE ABOUT US →
+          </a>
+        </div>
+        <video
+          class="story-video-frontpage"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+        >
+          <source src="./frontpage/banzo_forsidefilm.mp4" type="video/mp4" />
+        </video>
+      </section>
+
+      <!--CHRISTMAS (kampagne)-->
+      <section class="season">
+        <div class="season-text">
+          <h2 class="season-h2">IT'S CHRISTMAS TIME!</h2>
+          <p class="season-p">
+            Try our new Christmas pita: slow-roasted pork with crispy crackling,
+            pickled red cabbage, and fresh herbs, all tucked into our sourdough
+            pita. Rich, crunchy, and a little festive. Only here for the
+            holidays.
+          </p>
+
+          <a class="button-orange-frontpage" href="#">
+            GET IT WHILTE IT LASTS →</a
+          >
+        </div>
+
+        <!--POLAROID, man behøver kun skifte src på .polaroid-photo, når sæsonen skifter-->
+        <figure class="polaroid">
+          <img class="polaroid-bow" src="./frontpage/christmas.svg" alt="" />
+          <img
+            class="polaroid-photo"
+            src="./frontpage/forchristmascampaign-2.webp"
+            alt="Banzos julepita"
+          />
+          <figcaption>
+            <span class="polaroid-title">Merry Christmas </span>
+            <span class="polaroid-sub">From the Banzo team</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!--INSTAGRAM (marquee)-->
+      <section class="insta">
+        <div class="insta-header">
+          <h2>OUR INSTAGRAM</h2>
+          <img class="insta-svg" src="./frontpage/instagram.svg" alt="" />
+          <a
+            class="button-orange-frontpage"
+            href="https://www.instagram.com/banzo_cph/"
+            >FOLLOW US ON INSTAGRAM →</a
+          >
+        </div>
+        <div class="marquee">
+          <div class="marquee-track">
+            <!--Sæt 1-->
+            <a
+              href="https://www.instagram.com/share/F_iO7SQwY"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta1.webp" alt="Banzo på Instagram" />
+            </a>
+            <a
+              href="https://www.instagram.com/share/FO45iWoZK?utm_source=ig_web_button_share_sheet"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta2.webp" alt="Banzo på Instagram" />
+            </a>
+            <a
+              href="https://www.instagram.com/share/FbbDXm7BW"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta3.webp" alt="Banzo på Instagram" />
+            </a>
+            <a
+              href="https://www.instagram.com/share/GHcVpHNTo?utm_source=ig_web_button_share_sheet"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta4.webp" alt="Banzo på Instagram" />
+            </a>
+            <a
+              href="https://www.instagram.com/share/ERnHqpAvB"
+              target="_blank"
+              rel="noopener"
+              ><img src="./frontpage/insta5.webp" alt="Banzo på Instagram" />
+            </a>
+            <a
+              href="https://www.instagram.com/share/KjaDRU7qN"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta6.webp" alt="Banzo på Instagram"
+            /></a>
+            <a
+              href="https://www.instagram.com/share/DybNotSkQ"
+              target="_blank"
+              rel="noopener"
+              ><img src="./frontpage/insta7.webp" alt="Banzo på Instagram"
+            /></a>
+            <a
+              href="https://www.instagram.com/share/EQZlmUR3b"
+              target="_blank"
+              rel="noopener"
+              ><img src="./frontpage/insta8.webp" alt="Banzo på Instagram"
+            /></a>
+            <!--Sæt 2-->
+            <a
+              href="https://www.instagram.com/share/F_iO7SQwY"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta1.webp" alt="" aria-hidden="true"
+            /></a>
+            <a
+              href="https://www.instagram.com/share/FO45iWoZK?utm_source=ig_web_button_share_sheet"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta2.webp" alt="" aria-hidden="true"
+            /></a>
+            <a
+              href="https://www.instagram.com/share/FbbDXm7BW"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta3.webp" alt="" aria-hidden="true"
+            /></a>
+            <a
+              href="https://www.instagram.com/share/GHcVpHNTo?utm_source=ig_web_button_share_sheet"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta4.webp" alt="" aria-hidden="true"
+            /></a>
+            <a
+              href="https://www.instagram.com/share/ERnHqpAvB"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta5.webp" alt="" aria-hidden="true"
+            /></a>
+            <a
+              href="https://www.instagram.com/share/KjaDRU7qN"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta6.webp" alt="" aria-hidden="true"
+            /></a>
+            <a
+              href="https://www.instagram.com/share/DybNotSkQ"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta7.webp" alt="" aria-hidden="true"
+            /></a>
+            <a
+              href="https://www.instagram.com/share/EQZlmUR3b"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="./frontpage/insta8.webp" alt="" aria-hidden="true"
+            /></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--Indsæt footer her-->
+
     <!--Script skal stå i bunden af body ALTID-->
     <script src="/javascript/mutual.js"></script>
   </body>
